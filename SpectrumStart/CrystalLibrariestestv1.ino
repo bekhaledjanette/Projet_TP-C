@@ -40,7 +40,7 @@ This example code is in the public domain.
 https://docs.arduino.cc/learn/electronics/lcd-displays
 
 */
-
+/*
 // include the library code:
 #include <LiquidCrystal.h>
 
@@ -49,7 +49,7 @@ https://docs.arduino.cc/learn/electronics/lcd-displays
 const int rs = 2, en = 3, d4 = 4, d5 = 5, d6 = 6, d7 = 7;
 LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
 
-void setup() {
+//void setup() {
 // set up the LCD's number of columns and rows:
 lcd.begin(16, 2);
 // Print a message to the LCD.
@@ -62,3 +62,5 @@ void loop() {
 lcd.setCursor(0, 1);
 // print the number of seconds since reset:
 lcd.print(millis() / 1000);
+
+*/
